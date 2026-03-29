@@ -1,0 +1,69 @@
+Create a premium, high-conversion website for an IT repair and diagnostics company named "ISTECH SOLUTIONS".
+
+Goal: The website must feel real, practical, and focused on repair services — not generic, not product-based, not minimal. It should look like a trusted, busy repair center.
+
+Design Style:
+- Dark modern theme with black background
+- Strong red accents for urgency and CTAs
+- Subtle blue highlights for tech feel
+- White text for clarity
+- Slight glow effects, modern shadows, depth
+- Professional but slightly bold and dynamic
+
+IMPORTANT:
+This is NOT an ecommerce or product website.
+Focus only on services: diagnostics, repair, troubleshooting.
+
+Homepage Structure:
+
+1. HERO SECTION (very strong):
+- Background: real repair workshop (technician fixing laptop / motherboard)
+- Headline: "Professional Diagnostics & Repair Services"
+- Subheadline: "Fast, reliable solutions for laptops, PCs, and devices"
+- CTA buttons: "Book a Repair" (red), "Call Now"
+- Add trust badge: "Same Day Service Available"
+
+2. TRUST STRIP:
+- "Fast Turnaround | Certified Technicians | Affordable Pricing"
+
+3. SERVICES (visual + real):
+- Laptop & PC Repair (image: technician working)
+- Hardware Diagnostics (image: testing tools)
+- Software Troubleshooting (image: screen fixing)
+- System Optimization
+
+Each should feel like real work, not icons only.
+
+4. HOW IT WORKS (horizontal steps):
+- Diagnose → Repair → Test → Deliver
+- With clean icons + arrows
+
+5. REAL WORK SHOWCASE:
+- Images of internal components, tools, repair process
+- Slight dark overlay for premium feel
+
+6. BEFORE & AFTER:
+- Damaged vs fixed device visuals
+- Clear transformation
+
+7. CUSTOMER REVIEWS:
+- 3–4 reviews with 5-star rating
+- Short and realistic text
+
+8. STRONG CTA SECTION:
+- "Get Your Device Fixed Today"
+- Call button + form
+
+9. FOOTER:
+- Contact details
+- Simple layout
+
+EXTRA:
+- Sticky "Call Now" button
+- Smooth scroll animations
+- Slight hover effects
+- Clean spacing (not crowded)
+
+FINAL INSTRUCTION:
+Make the design feel like a real, busy repair business website — not generic, not empty, not boring.
+Focus on trust, real visuals, and conversions.

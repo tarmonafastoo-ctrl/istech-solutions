@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "ISTECH SOLUTIONS"
+version = "1.0.0"
+id = "artifacts/istech-solutions"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 20803
+
+[services.development]
+run = "pnpm --filter @workspace/istech-solutions run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/istech-solutions", "run", "build" ]
+publicDir = "artifacts/istech-solutions/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20803"
+BASE_PATH = "/"
