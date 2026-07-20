@@ -6,7 +6,7 @@ import { logger } from "./lib/logger";
 
 const app: Express = express();
 
-const loggerMiddleware = pinoHttp({
+const loggerMiddleware = (pinoHttp as any)({
   logger,
   serializers: {
     req(req: any) {
