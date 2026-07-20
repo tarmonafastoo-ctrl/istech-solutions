@@ -1,0 +1,6 @@
+{
+  "buildCommand": "pnpm --filter @workspace/istech-solutions run build",
+  "outputDirectory": "artifacts/istech-solutions/dist/public",
+  "installCommand": "pnpm install --no-frozen-lockfile",
+  "framework": null
+}
