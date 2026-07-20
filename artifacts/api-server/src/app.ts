@@ -7,7 +7,7 @@ import { logger } from "./lib/logger";
 const app: Express = express();
 
 app.use(
-  pinoHttp({
+  (pinoHttp as any)({
     logger,
     serializers: {
       req(req: any) {
@@ -23,7 +23,7 @@ app.use(
         };
       },
     },
-  } as any),
+  }),
 );
 app.use(cors());
 app.use(express.json());
