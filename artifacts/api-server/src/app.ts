@@ -7,7 +7,7 @@ import { logger } from "./lib/logger";
 const app: Express = express();
 
 app.use(
-  (pinoHttp as unknown as typeof pinoHttp)({
+  pinoHttp({
     logger,
     serializers: {
       req(req: Request) {
