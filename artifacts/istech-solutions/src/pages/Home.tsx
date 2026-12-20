@@ -262,7 +262,7 @@ function ServicesSection() {
       description:
         "Screen replacements, keyboard fixes, motherboard repairs, power issues — we handle all hardware problems for any brand.",
   
-      image: "/PC REPAIR.jpeg",
+      image: "/PC  REPAIR.jpeg",
       tags: ["Screen Repair", "Motherboard", "Keyboard"],
     },
     {
