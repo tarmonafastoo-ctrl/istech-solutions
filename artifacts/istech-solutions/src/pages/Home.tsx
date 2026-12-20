@@ -663,77 +663,82 @@ function ReviewsSection() {
               4.9/5 from 191+ reviews
             </span>
           </div>
-                   <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {reviews.map((r, i) => (
-              <div
-                key={r.name}
-                className={`bg-[#0d0d0d] border border-white/5 rounded-xl p-6 card-glow transition-all duration-700 ${inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}
-                style={{ transitionDelay: `${i * 100}ms` }}
-              >
-                <div className="flex gap-0.5 text-yellow-400 mb-4">
-                  {[...Array(r.rating)].map((_, j) => (
-                    <Star key={j} size={14} fill="currentColor" />
-                  ))}
-                </div>
-                <p className="text-gray-300 text-sm leading-relaxed mb-5">
-                  "{r.text}"
-                </p>
-                <div className="flex items-center gap-3 pt-4 border-t border-white/5">
-                  <div className="w-9 h-9 bg-red-600/30 rounded-full flex items-center justify-center text-red-400 text-xs font-bold">
-                    {r.initials}
-                  </div>
-                           </div>
         </div>
-      </section>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {reviews.map((r, i) => (
+            <div
+              key={r.name}
+              className={`bg-[#0d0d0d] border border-white/5 rounded-xl p-6 card-glow transition-all duration-700 ${inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}
+              style={{ transitionDelay: `${i * 100}ms` }}
+            >
+              <div className="flex gap-0.5 text-yellow-400 mb-4">
+                {[...Array(r.rating)].map((_, j) => (
+                  <Star key={j} size={14} fill="currentColor" />
+                ))}
+              </div>
+              <p className="text-gray-300 text-sm leading-relaxed mb-5">
+                "{r.text}"
+              </p>
+              <div className="flex items-center gap-3 pt-4 border-t border-white/5">
+                <div className="w-9 h-9 bg-red-600/30 rounded-full flex items-center justify-center text-red-400 text-xs font-bold">
+                  {r.initials}
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
     );
   }
 
   function CTASection() {
     const { ref, inView } = useInView();
 
-    <section className="py-24 relative overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-to-br from-red-950/80 via-black to-blue-950/40" />
-      <div className="absolute inset-0">
-        <div className="absolute top-0 left-1/4 w-96 h-96 bg-red-600/15 rounded-full blur-3xl" />
-        <div className="absolute bottom-0 right-1/4 w-64 h-64 bg-blue-600/15 rounded-full blur-3xl" />
-      </div>
+    return (
+      <section className="py-24 relative overflow-hidden">
+        <div className="absolute inset-0 bg-gradient-to-br from-red-950/80 via-black to-blue-950/40" />
+        <div className="absolute inset-0">
+          <div className="absolute top-0 left-1/4 w-96 h-96 bg-red-600/15 rounded-full blur-3xl" />
+          <div className="absolute bottom-0 right-1/4 w-64 h-64 bg-blue-600/15 rounded-full blur-3xl" />
+        </div>
 
-      <div
-        ref={ref}
-        className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center"
-      >
         <div
-          className={`transition-all duration-700 ${inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
+          ref={ref}
+          className="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center"
         >
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white mb-4">
-            Get Your Device Fixed Today
-          </h2>
-          <p className="text-gray-300 text-lg mb-10 max-w-xl mx-auto">
-            Don't let a broken device slow you down. Drop in, call us, or submit
-            a repair request and we'll get back to you fast.
-          </p>
+          <div
+            className={`transition-all duration-700 ${inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"}`}
+          >
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white mb-4">
+              Get Your Device Fixed Today
+            </h2>
+            <p className="text-gray-300 text-lg mb-10 max-w-xl mx-auto">
+              Don't let a broken device slow you down. Drop in, call us, or submit
+              a repair request and we'll get back to you fast.
+            </p>
 
-          <div className="flex flex-col sm:flex-row gap-4 justify-center mb-14">
-            <a
-              href={`tel:${PHONE_NUMBER}`}
-              className="inline-flex items-center justify-center gap-2 bg-red-600 hover:bg-red-500 text-white px-8 py-4 rounded-md text-base font-bold transition-all duration-200 red-glow"
-            >
-              <Phone size={18} />
-              Call Now — {PHONE_NUMBER}
-            </a>
-            <a
-              href="#contact"
-              className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/20 text-white px-8 py-4 rounded-md text-base font-bold transition-all duration-200"
-            >
-              Submit a Request
-              <ArrowRight size={18} />
-            </a>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center mb-14">
+              <a
+                href={`tel:${PHONE_NUMBER}`}
+                className="inline-flex items-center justify-center gap-2 bg-red-600 hover:bg-red-500 text-white px-8 py-4 rounded-md text-base font-bold transition-all duration-200 red-glow"
+              >
+                <Phone size={18} />
+                Call Now — {PHONE_NUMBER}
+              </a>
+              <a
+                href="#contact"
+                className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/20 text-white px-8 py-4 rounded-md text-base font-bold transition-all duration-200"
+              >
+                Submit a Request
+                <ArrowRight size={18} />
+              </a>
+            </div>
           </div>
         </div>
-      </div>
-    </section>
-  );
-}
+      </section>
+    );
+  }
 
 function ContactSection() {
   const { ref, inView } = useInView();
