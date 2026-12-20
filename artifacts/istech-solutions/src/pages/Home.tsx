@@ -18,7 +18,7 @@ import {
   X,
 } from "lucide-react";
 
-const PHONE_NUMBER = "+1 (800) 478-3247";
+const PHONE_NUMBER = "+44 7736 280491";
 
 function useInView(threshold = 0.15) {
   const ref = useRef<HTMLDivElement>(null);
