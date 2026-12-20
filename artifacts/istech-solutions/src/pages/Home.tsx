@@ -656,12 +656,11 @@ function ReviewsSection() {
               <Star key={i} size={20} fill="currentColor" />
             ))}
             <span className="text-gray-300 text-sm ml-1">
-              4.9/5 from 500+ reviews
+              4.9/5 from 191+ reviews
             </span>
           </div>
         </div>
-
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="sk-ww-google-reviews" data-embed-id="25736808"></div><script src="https://widgets.sociablekit.com/google-reviews/widget.js" defer></script>">
           {reviews.map((r, i) => (
             <div
               key={r.name}
