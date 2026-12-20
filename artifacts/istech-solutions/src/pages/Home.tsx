@@ -610,35 +610,8 @@ function BeforeAfterSection() {
 function ReviewsSection() {
   const { ref, inView } = useInView();
 
-  const reviews = [
-    {
-      name: "KEVIN TOLE",
-      location: "UK",
-      rating: 5,
-      text: "A great find. Irfan is courteous, knowledgable and goes out of his way to get you the best he can. Great service, superb finish I recommend these guys (but make sure you ring or text first to check the shop is open as yer man is everywhere helping customers). This is a great small business which deserves to succeed. They did my job and got the laptop back to me the next day in tip top condition. Thanks a lot guyd",
-      initials: "MT",
-    },
-    {
-      name: "BEN O'NEILL",
-      location: "UK, GLASGOW",
-      rating: 5,
-      text: "Couldn’t recommend Irfan more! Helped me with a more unique technical issue on a Sunday. He communicated quickly and even dropped off the parts I needed at my home.
-Will go to again I have anymore digital needs.",
-      initials: "SK",
-    },
-    {
-      name: "CLAIRE MONAGHAN",
-      location: "UK, GLASGOW",
-      rating: 5,
-      text: "Excellent customer service from start to finish. They listened carefully to my initial concerns, quickly identified the issues, and collected and returned my laptop on the very same day.
-
-I hadn't used this service before but the excellent reviews steered me here, I was not disappointed!
-
-I was kept informed throughout the repair process,  regular updates on the work being carried out. They upgraded the RAM and SSD, cleaned the fan, and completed everything at an incredibly reasonable price.
-
-My laptop is now working much faster and smoother than it had been, I couldn't be happier with the service, 10/10. I cannot recommend highly enough!",
-      initials: "JR",
-    },
+  
+   
     {
       name: "Priya M.",
       location: "UK",
@@ -655,7 +628,29 @@ React.useEffect(() => {
   document.body.appendChild(script);
   return () => {
     document.body.removeChild(script);
-  };
+  }; 
+  const reviews = [
+    {
+      name: "KEVIN TOLE",
+      location: "UK",
+      rating: 5,
+      text: "A great find. Irfan is courteous, knowledgable and goes out of his way to get you the best he can. Great service, superb finish I recommend these guys",
+      initials: "KT",
+    },
+    {
+      name: "BEN O'NEILL",
+      location: "UK, GLASGOW",
+      rating: 5,
+      text: "Couldn't recommend Irfan more! Helped me with a more unique technical issue on a Sunday. He communicated quickly and even dropped off the parts I needed. Will go to again if I have anymore digital needs.",
+      initials: "BO",
+    },
+    {
+      name: "CLAIRE MONAGHAN",
+      location: "UK, GLASGOW",
+      rating: 5,
+      text: "Excellent customer service from start to finish. They listened carefully to my initial concerns, quickly identified the issues, and collected and returned my laptop promptly. I hadn't used this service before but the excellent reviews steered me here, I was not disappointed. I was kept informed throughout the repair process, regular updates on the work being carried out and the cost before proceeding. My laptop is now working much faster and smoother than it had been, I couldn't be happier with the result.",
+      initials: "CM",
+
 }, []);
 
   return (
