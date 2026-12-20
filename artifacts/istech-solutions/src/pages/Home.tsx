@@ -261,8 +261,9 @@ function ServicesSection() {
       title: "Laptop & PC Repair",
       description:
         "Screen replacements, keyboard fixes, motherboard repairs, power issues — we handle all hardware problems for any brand.",
-      image:
-        "https://images.unsplash.com/photo-1587831990711-23ca6441447b?w=600&q=80",
+  
+        "image:
+          "/PC REPAIR.jpeg",
       tags: ["Screen Repair", "Motherboard", "Keyboard"],
     },
     {
@@ -270,8 +271,9 @@ function ServicesSection() {
       title: "Hardware Diagnostics",
       description:
         "Comprehensive testing with professional-grade tools to identify failing components before they cause data loss.",
-      image:
-        "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?w=600&q=80",
+    
+        "image: 
+          "/HARWARE DIGOSTIC.jpeg",
       tags: ["Component Testing", "RAM / SSD", "Thermal"],
     },
     {
@@ -288,8 +290,10 @@ function ServicesSection() {
       title: "System Optimization",
       description:
         "Speed up your aging machine with a deep clean, SSD upgrades, RAM boosts, and performance tuning.",
-      image:
-        "https://images.unsplash.com/photo-1563770660941-10a63607e88c?w=600&q=80",
+    
+        "image:
+          "/SYSTEM OPTIMISATION.jpeg",
+
       tags: ["SSD Upgrade", "RAM Boost", "Cleanup"],
     },
   ];
