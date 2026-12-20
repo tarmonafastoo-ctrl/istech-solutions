@@ -262,8 +262,7 @@ function ServicesSection() {
       description:
         "Screen replacements, keyboard fixes, motherboard repairs, power issues — we handle all hardware problems for any brand.",
   
-      image: 
-        "/PC REPAIR.jpeg",
+      image:"/PC REPAIR.jpeg",
       tags: ["Screen Repair", "Motherboard", "Keyboard"],
     },
     {
@@ -272,8 +271,7 @@ function ServicesSection() {
       description:
         "Comprehensive testing with professional-grade tools to identify failing components before they cause data loss.",
     
-        image: 
-          "/HARWARE DIGOSTIC.jpeg",
+        image:"/HARWARE DIGOSTIC.jpeg",
       tags: ["Component Testing", "RAM / SSD", "Thermal"],
     },
     {
