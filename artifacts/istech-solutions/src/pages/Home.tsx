@@ -609,26 +609,6 @@ function BeforeAfterSection() {
 
 function ReviewsSection() {
   const { ref, inView } = useInView();
-
-  
-   
-    {
-      name: "Priya M.",
-      location: "UK",
-      rating: 5,
-      text: "My PC was running incredibly slow. After their optimization service it boots in 8 seconds and runs like new. Highly recommend.",
-      initials: "PM",
-    },
-  ];
-React.useEffect(() => {
-  const script = document.createElement("script");
-  script.src = "https://sociablekit.com";
-  script.async = true;
-  script.defer = true;
-  document.body.appendChild(script);
-  return () => {
-    document.body.removeChild(script);
-  }; 
   const reviews = [
     {
       name: "KEVIN TOLE",
@@ -650,7 +630,26 @@ React.useEffect(() => {
       rating: 5,
       text: "Excellent customer service from start to finish. They listened carefully to my initial concerns, quickly identified the issues, and collected and returned my laptop promptly. I hadn't used this service before but the excellent reviews steered me here, I was not disappointed. I was kept informed throughout the repair process, regular updates on the work being carried out and the cost before proceeding. My laptop is now working much faster and smoother than it had been, I couldn't be happier with the result.",
       initials: "CM",
+    },
 
+  
+   
+    {
+      name: "Priya M.",
+      location: "UK",
+      rating: 5,
+      text: "My PC was running incredibly slow. After their optimization service it boots in 8 seconds and runs like new. Highly recommend.",
+      initials: "PM",
+    },
+  ];
+React.useEffect(() => {
+  const script = document.createElement("script");
+  script.src = "https://sociablekit.com";
+  script.async = true;
+  script.defer = true;
+  document.body.appendChild(script);
+  return () => {
+    document.body.removeChild(script);
 }, []);
 
   return (
