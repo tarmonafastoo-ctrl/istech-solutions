@@ -610,34 +610,51 @@ function ReviewsSection() {
 
   const reviews = [
     {
-      name: "Marcus T.",
-      location: "New York, NY",
+      name: "KEVIN TOLE".
+      location: "UK",
       rating: 5,
-      text: "Brought my liquid-damaged MacBook in with no hope. They had it running perfectly in 2 days. Absolute lifesavers for my work.",
+      text: "A great find. Irfan is courteous, knowledgable and goes out of his way to get you the best he can. Great service, superb finish I recommend these guys (but make sure you ring or text first to check the shop is open as yer man is everywhere helping customers). This is a great small business which deserves to succeed. They did my job and got the laptop back to me the next day in tip top condition. Thanks a lot guyd",
       initials: "MT",
     },
     {
-      name: "Sandra K.",
-      location: "Los Angeles, CA",
+      name: "BEN O'NEILL",
+      location: "UK, GLASGOW",
       rating: 5,
-      text: "Fast, honest, and incredibly skilled. My laptop screen was fixed within the same day at a fraction of the Apple Store price.",
+      text: "Couldn’t recommend Irfan more! Helped me with a more unique technical issue on a Sunday. He communicated quickly and even dropped off the parts I needed at my home.
+Will go to again if I have anymore digital needs.",
       initials: "SK",
     },
     {
-      name: "James R.",
-      location: "Chicago, IL",
+      name: "CLAIRE MONAGHAN",
+      location: "UK, GLASGOW",
       rating: 5,
-      text: "Recovered all my data from a dead hard drive. I thought everything was gone forever. These guys are genuinely incredible.",
+      text: "Excellent customer service from start to finish. They listened carefully to my initial concerns, quickly identified the issues, and collected and returned my laptop on the very same day.
+
+I hadn't used this service before but the excellent reviews steered me here, I was not disappointed!
+
+I was kept informed throughout the repair process, with regular updates on the work being carried out. They upgraded the RAM and SSD, cleaned the fan, and completed everything at an incredibly reasonable price.
+
+My laptop is now working much faster and smoother than it had been, I couldn't be happier with the service, 10/10. I cannot recommend highly enough!",
       initials: "JR",
     },
     {
       name: "Priya M.",
-      location: "Austin, TX",
+      location: "UK",
       rating: 5,
       text: "My PC was running incredibly slow. After their optimization service it boots in 8 seconds and runs like new. Highly recommend.",
       initials: "PM",
     },
   ];
+React.useEffect(() => {
+  const script = document.createElement("script");
+  script.src = "https://sociablekit.com";
+  script.async = true;
+  script.defer = true;
+  document.body.appendChild(script);
+  return () => {
+    document.body.removeChild(script);
+  };
+}, []);
 
   return (
     <section id="reviews" className="py-24 bg-black">
