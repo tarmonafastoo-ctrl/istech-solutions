@@ -682,22 +682,15 @@ function ReviewsSection() {
                   <div className="w-9 h-9 bg-red-600/30 rounded-full flex items-center justify-center text-red-400 text-xs font-bold">
                     {r.initials}
                   </div>
-                  <div>
-                    <p className="text-white text-sm font-semibold">{r.name}</p>
-                    <p className="text-gray-500 text-xs">{r.location}</p>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
+                           </div>
         </div>
+      </section>
+    );
+  }
 
-}
+  function CTASection() {
+    const { ref, inView } = useInView();
 
-function CTASection() {
-  const { ref, inView } = useInView();
-
-  return (
     <section className="py-24 relative overflow-hidden">
       <div className="absolute inset-0 bg-gradient-to-br from-red-950/80 via-black to-blue-950/40" />
       <div className="absolute inset-0">
