@@ -659,18 +659,10 @@ function ReviewsSection() {
               4.9/5 from 191+ reviews
             </span>
           </div>
+          <div className="sk-ww-google-reviews" data-embed-id="25736808"></div>
+
         </div>
-<div class="sk-ww-google-reviews" data-embed-id="25736808"></div><script src="https://widgets.sociablekit.com/google-reviews/widget.js" defer></script>">
-          {reviews.map((r, i) => (
-            <div
-              key={r.name}
-              className={`bg-[#0d0d0d] border border-white/5 rounded-xl p-6 card-glow transition-all duration-700 ${inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}
-              style={{ transitionDelay: `${i * 100}ms` }}
-            >
-              <div className="flex gap-0.5 text-yellow-400 mb-4">
-                {[...Array(r.rating)].map((_, j) => (
-                  <Star key={j} size={14} fill="currentColor" />
-                ))}
+
               </div>
               <p className="text-gray-300 text-sm leading-relaxed mb-5">
                 "{r.text}"
