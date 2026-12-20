@@ -663,29 +663,35 @@ function ReviewsSection() {
               4.9/5 from 191+ reviews
             </span>
           </div>
-          <div className="sk-ww-google-reviews" data-embed-id="25736808"></div>
-
+                   <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            {reviews.map((r, i) => (
+              <div
+                key={r.name}
+                className={`bg-[#0d0d0d] border border-white/5 rounded-xl p-6 card-glow transition-all duration-700 ${inView ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"}`}
+                style={{ transitionDelay: `${i * 100}ms` }}
+              >
+                <div className="flex gap-0.5 text-yellow-400 mb-4">
+                  {[...Array(r.rating)].map((_, j) => (
+                    <Star key={j} size={14} fill="currentColor" />
+                  ))}
+                </div>
+                <p className="text-gray-300 text-sm leading-relaxed mb-5">
+                  "{r.text}"
+                </p>
+                <div className="flex items-center gap-3 pt-4 border-t border-white/5">
+                  <div className="w-9 h-9 bg-red-600/30 rounded-full flex items-center justify-center text-red-400 text-xs font-bold">
+                    {r.initials}
+                  </div>
+                  <div>
+                    <p className="text-white text-sm font-semibold">{r.name}</p>
+                    <p className="text-gray-500 text-xs">{r.location}</p>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
 
-              </div>
-              <p className="text-gray-300 text-sm leading-relaxed mb-5">
-                "{r.text}"
-              </p>
-              <div className="flex items-center gap-3 pt-4 border-t border-white/5">
-                <div className="w-9 h-9 bg-red-600/30 rounded-full flex items-center justify-center text-red-400 text-xs font-bold">
-                  {r.initials}
-                </div>
-                <div>
-                  <p className="text-white text-sm font-semibold">{r.name}</p>
-                  <p className="text-gray-500 text-xs">{r.location}</p>
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
 }
 
 function CTASection() {
