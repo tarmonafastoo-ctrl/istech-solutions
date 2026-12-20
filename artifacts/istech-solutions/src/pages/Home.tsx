@@ -614,7 +614,7 @@ function ReviewsSection() {
 
   const reviews = [
     {
-      name: "KEVIN TOLE".
+      name: "KEVIN TOLE",
       location: "UK",
       rating: 5,
       text: "A great find. Irfan is courteous, knowledgable and goes out of his way to get you the best he can. Great service, superb finish I recommend these guys (but make sure you ring or text first to check the shop is open as yer man is everywhere helping customers). This is a great small business which deserves to succeed. They did my job and got the laptop back to me the next day in tip top condition. Thanks a lot guyd",
