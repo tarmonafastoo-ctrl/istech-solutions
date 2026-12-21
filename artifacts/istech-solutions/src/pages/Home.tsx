@@ -643,6 +643,40 @@ function ReviewsSection() {
       initials: "PM",
     },
   ];
+function GoogleWidgetSection() {
+  React.useEffect(() => {
+    const script = document.createElement("script");
+    script.src = "https://widgets.sociablekit.com/google-reviews/widget.js";
+    script.defer = true;
+    document.body.appendChild(script);
+
+    return () => {
+      if (document.body.contains(script)) {
+        document.body.removeChild(script);
+      }
+    };
+  }, []);
+
+  return (
+    <section className="py-16 px-4 bg-[#080808] border-t border-white/5">
+      <div className="max-w-7xl mx-auto">
+        <div className="text-center mb-10">
+          <span className="text-red-500 text-xs font-semibold tracking-widest uppercase">
+            Verified Feedback
+          </span>
+          <h2 className="text-3xl sm:text-4xl font-bold text-white mt-2">
+            Live Google Reviews
+          </h2>
+        </div>
+
+        {/* SociableKIT Widget Container */}
+        <div className="rounded-2xl overflow-hidden bg-white/5 p-4 border border-white/10">
+          <div className="sk-ww-google-reviews" data-embed-id="25736808"></div>
+        </div>
+      </div>
+    </section>
+  );
+}
 
   return (
     <section id="reviews" className="py-24 bg-black">
