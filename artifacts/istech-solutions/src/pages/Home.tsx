@@ -462,19 +462,19 @@ function GallerySection() {
 
   const images = [
     {
-      src: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=80",
+      src: "COMPONENT LEVEL REPAIR.jpeg",
       label: "Component Level Repair",
     },
     {
-      src: "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?w=600&q=80",
+      src: "HARDWARE DIGNOSTIC.jpeg",
       label: "Hardware Diagnostics",
     },
     {
-      src: "https://images.unsplash.com/photo-1504610926078-a1611febcad3?w=600&q=80",
+      src: "BEFORE2.jpeg",
       label: "Laptop Disassembly",
     },
     {
-      src: "https://images.unsplash.com/photo-1563770660941-10a63607e88c?w=600&q=80",
+      src: "PREVISION TOOL.jpeg",
       label: "Precision Tools",
     },
     {
