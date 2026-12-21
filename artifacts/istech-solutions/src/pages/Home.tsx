@@ -553,9 +553,9 @@ function BeforeAfterSection() {
     },
     {
       before:
-        "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&q=80",
+        "before3.jpeg",
       after:
-        "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=500&q=80",
+        "after3.jpeg",
       label: "Water Damage → Fully Restored",
     },
   ];
