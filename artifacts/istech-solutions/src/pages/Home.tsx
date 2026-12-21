@@ -694,19 +694,6 @@ function ReviewsSection() {
   }
 
 function GoogleWidgetSection() {
-  React.useEffect(() => {
-    const script = document.createElement("script");
-    script.src = "https://sociablekit.com";
-    script.defer = true;
-    document.body.appendChild(script);
-
-    return () => {
-      if (document.body.contains(script)) {
-        document.body.removeChild(script);
-      }
-    };
-  }, []);
-
   return (
     <section className="py-16 px-4 bg-[#080808] border-t border-white/5">
       <div className="max-w-7xl mx-auto">
@@ -718,14 +705,23 @@ function GoogleWidgetSection() {
             Live Google Reviews
           </h2>
         </div>
-       <div className="rounded-2xl overflow-hidden bg-white/5 p-4 border border-white/10">
 
-          <div className="sk-ww-google-reviews" data-embed-id="25736808"></div>
+        <div className="rounded-2xl overflow-hidden bg-white/5 p-4 border border-white/10">
+          <iframe
+            src="https://widgets.sociablekit.com/google-reviews/iframe/25736808"
+            frameBorder="0"
+            width="100%"
+            height="550"
+            title="Live Google Reviews"
+            className="w-full rounded-xl"
+          />
         </div>
       </div>
     </section>
   );
 }
+
+  
 
   function CTASection() {
     const { ref, inView } = useInView();
