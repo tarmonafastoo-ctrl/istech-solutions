@@ -536,9 +536,9 @@ function BeforeAfterSection() {
   const pairs = [
     {
       before:
-        "https://images.unsplash.com/photo-1588702547919-26089e690ecc?w=500&q=80",
+        "BEFORE2.jpeg",
       after:
-        "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=500&q=80",
+        "AFTER.jpeg",
       label: "Cracked Screen → Replaced",
     },
     {
