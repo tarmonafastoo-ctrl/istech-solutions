@@ -186,18 +186,24 @@ function HeroSection() {
           </a>
         </div>
 
-        <div className="flex flex-wrap justify-center gap-6 mt-12 text-sm text-gray-400">
-            {["Free Diagnostics",    "Upto 90 days warranty on repairs ",
-              "Collection and delivery service available"].map(
-            (badge) => (
-              <div key={badge} className="flex items-center gap-2">
-                <CheckCircle size={16} className="text-green-500" />
-                {badge}
-              </div>
-            ),
-          )}
-        </div>
+       <div className="flex flex-col items-center gap-3 mt-12 text-sm text-gray-400">
+  {/* Top Row */}
+  <div className="flex flex-wrap justify-center gap-6">
+    {["Free Diagnostics", "Upto 90 days warranty on repairs"].map((badge) => (
+      <div key={badge} className="flex items-center gap-2">
+        <CheckCircle size={16} className="text-green-500" />
+        {badge}
       </div>
+    ))}
+  </div>
+
+  {/* Second Line */}
+  <div className="flex items-center gap-2">
+    <CheckCircle size={16} className="text-green-500" />
+    Collection and delivery service available
+  </div>
+</div>
+
 
       <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 animate-bounce">
         <div className="w-6 h-10 border-2 border-white/30 rounded-full flex items-start justify-center pt-2">
