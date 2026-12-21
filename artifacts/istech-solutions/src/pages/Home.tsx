@@ -1112,6 +1112,11 @@ function StickyCallButton() {
     </a>
   );
 }
+<div className="border-t border-gray-800 py-6 text-center text-sm text-gray-400">
+  <p>
+    Made by <span className="text-white font-medium">Tarmona Fastoo</span>
+  </p>
+</div>
 
 export default function Home() {
   return (
