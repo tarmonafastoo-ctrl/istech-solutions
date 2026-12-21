@@ -425,7 +425,11 @@ function HowItWorksSection() {
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white mt-3 mb-4">
 
-            
+        <div className="max-w-5xl mx-auto px-4 mt-14 mb-16 text-center">
+  <h3 className="text-xl md:text-2xl font-bold text-white mb-6">
+    Other Devices &amp; Electronics We Repair
+  </h3>
+
   <div className="flex flex-wrap justify-center gap-3">
     {[
       "PlayStation",
@@ -439,8 +443,7 @@ function HowItWorksSection() {
       "TV Box/Firestick",
       "Circuit Board",
     ].map((item) => (
-      <div 
-        
+      <div
         key={item}
         className="flex items-center gap-2 px-4 py-2.5 rounded-lg bg-white/5 border border-white/10 text-sm text-gray-200 hover:border-red-500/50 transition"
       >
@@ -450,6 +453,9 @@ function HowItWorksSection() {
     ))}
   </div>
 </div>
+    
+
+   
             How It Works
           </h2>
           <p className="text-gray-400 max-w-xl mx-auto">
