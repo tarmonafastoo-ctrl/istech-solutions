@@ -431,6 +431,34 @@ function HowItWorksSection() {
             start to finish.
           </p>
         </div>
+<div className="max-w-5xl mx-auto px-4 mt-14 text-center">
+  <h3 className="text-xl md:text-2xl font-bold text-white mb-6">
+    Other Devices &amp; Electronics We Repair
+  </h3>
+
+  <div className="flex flex-wrap justify-center gap-3">
+    {[
+      "PlayStation",
+      "Xbox",
+      "Nintendo",
+      "Other Games Console",
+      "Keyboard/Mouse",
+      "Printer/Scanner",
+      "Speaker/Headphones",
+      "DVD/Music Player",
+      "TV Box/Firestick",
+      "Circuit Board",
+    ].map((item) => (
+      <div
+        key={item}
+        className="flex items-center gap-2 px-4 py-2.5 rounded-lg bg-white/5 border border-white/10 text-sm text-gray-200 hover:border-red-500/50 transition"
+      >
+        <CheckCircle size={16} className="text-red-500 shrink-0" />
+        <span>{item}</span>
+      </div>
+    ))}
+  </div>
+</div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {steps.map((step, i) => (
