@@ -1051,13 +1051,19 @@ function Footer() {
                 <Phone size={13} /> {PHONE_NUMBER}
               </p>
               <p className="flex items-center gap-2">
-                <Mail size={13} /> support@istechsolutions.com
+                <Mail size={13} /> istechglasgow@gmail.com
               </p>
               <p className="flex items-center gap-2">
-                <MapPin size={13} /> 123 Tech Street, Suite 100
+                <MapPin size={13} /> 193 Gallowgate, Glasgow G1 5DR, United Kingdom
               </p>
               <p className="text-gray-600 text-xs mt-3">
-                Mon–Sat: 8:00am – 7:00pm
+                monday: 12:00 PM - 7:00 PM
+                Tuesday : 12:00 PM - 7:00 PM
+                Wednesday: 12:00 PM - 7:00 PM
+                Thursday: 12:00 PM - 7:00 PM
+                Friday: Closed
+                Saturday: 12:00 PM - 7:00 PM
+                Sunday: 12:00 PM - 7:00 PM
               </p>
             </div>
           </div>
