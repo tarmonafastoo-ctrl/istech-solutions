@@ -187,7 +187,7 @@ function HeroSection() {
         </div>
 
         <div className="flex flex-wrap justify-center gap-6 mt-12 text-sm text-gray-400">
-          {["Free Diagnostics", "90-Day Warranty", "No Fix, No Fee"].map(
+          {["Free Diagnostics", "90-Day Warranty", "Collection and Delivery service available"].map(
             (badge) => (
               <div key={badge} className="flex items-center gap-2">
                 <CheckCircle size={16} className="text-green-500" />
