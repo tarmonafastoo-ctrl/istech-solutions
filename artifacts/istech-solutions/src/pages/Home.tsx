@@ -872,7 +872,8 @@ function ContactSection() {
                     Visit Our Shop
                   </p>
                   <p className="text-gray-400 text-sm">
-                    Walk-ins welcome, We do prefer if you Text, Email or call us before arriving thanks
+                    Walk-ins welcome, 
+                    We do prefer if you Text, Email or call us before arriving thanks
                   </p>
                   <p className="text-green-400 font-medium">
                     193 Gallowgate, Glasgow G1 5DR, United Kingdom
