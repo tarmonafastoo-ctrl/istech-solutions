@@ -718,7 +718,8 @@ function GoogleWidgetSection() {
             Live Google Reviews
           </h2>
         </div>
-        <div className="rounded-2xl overflow-hidden bg-white/5 p-4 border border-white/10">
+       <div className="rounded-2xl overflow-hidden bg-white/5 p-4 border border-white/10">
+
           <div className="sk-ww-google-reviews" data-embed-id="25736808"></div>
         </div>
       </div>
