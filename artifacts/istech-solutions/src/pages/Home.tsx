@@ -431,7 +431,7 @@ function HowItWorksSection() {
             Getting your device fixed is simple. Here's what to expect from
             start to finish.
           </p>
-
+        </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           {steps.map((step, i) => (
@@ -459,8 +459,6 @@ function HowItWorksSection() {
               </div>
             </div>
           ))}
-        </div>
-                    ))}
         </div>
 
         <div className="max-w-5xl mx-auto px-4 mt-16 text-center">
@@ -491,9 +489,6 @@ function HowItWorksSection() {
             ))}
           </div>
         </div>
-      </div>
-    </section>
-
       </div>
     </section>
   );
