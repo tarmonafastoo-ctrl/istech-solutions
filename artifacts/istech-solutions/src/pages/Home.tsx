@@ -986,6 +986,36 @@ function ContactSection() {
                     <option value="imac" className="bg-black text-white">
                       iMac
                     </option>
+                    <option value="playstation" className="bg-black text-white">
+                      Playstation
+                    </option>
+                    <option value="xbox" className="bg-black text-white">
+                      Xbox
+                    </option>
+                    <option value="nintendo" className="bg-black text-white">
+                      Nintendo
+                    </option>
+                    <option value="other-games-console" className="bg-black text-white">
+                      Other Games Console
+                    </option>
+                    <option value="keyboard-mouse" className="bg-black text-white">
+                      Keyboard/Mouse
+                    </option>
+                    <option value="printer-scanner" className="bg-black text-white">
+                      Printer/Scanner
+                    </option>
+                    <option value="speaker-headphones" className="bg-black text-white">
+                      Speaker/Headphones
+                    </option>
+                    <option value="dvd-music-player" className="bg-black text-white">
+                      Dvd/Music Player
+                    </option>
+                    <option value="tv-box-firestick" className="bg-black text-white">
+                      TV box/Firestick
+                    </option>
+                    <option value="circuit-board" className="bg-black text-white">
+                      Circuit Board
+                    </option>
                     <option value="other" className="bg-black text-white">
                       Other
                     </option>
