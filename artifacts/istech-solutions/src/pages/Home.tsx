@@ -818,7 +818,16 @@ function ContactSection() {
                   <p className="text-white font-semibold mb-1">
                     Call Us Directly
                   </p>
-                  <p className="text-gray-400 text-sm">Mon–Sat, 8am–7pm</p>
+                 <div className="text-gray-400 text-sm space-y-1 my-2">
+  <p className="flex justify-between gap-6"><span>Monday:</span> <span>12:00 PM – 7:00 PM</span></p>
+  <p className="flex justify-between gap-6"><span>Tuesday:</span> <span>12:00 PM – 7:00 PM</span></p>
+  <p className="flex justify-between gap-6"><span>Wednesday:</span> <span>12:00 PM – 7:00 PM</span></p>
+  <p className="flex justify-between gap-6"><span>Thursday:</span> <span>12:00 PM – 7:00 PM</span></p>
+  <p className="flex justify-between gap-6 text-red-400"><span>Friday:</span> <span>Closed</span></p>
+  <p className="flex justify-between gap-6"><span>Saturday:</span> <span>12:00 PM – 7:00 PM</span></p>
+  <p className="flex justify-between gap-6"><span>Sunday:</span> <span>12:00 PM – 7:00 PM</span></p>
+</div>
+
                   <a
                     href={`tel:${PHONE_NUMBER}`}
                     className="text-red-400 hover:text-red-300 font-medium"
@@ -840,7 +849,7 @@ function ContactSection() {
                     href="mailto:support@istechsolutions.com"
                     className="text-blue-400 hover:text-blue-300 font-medium"
                   >
-                    support@istechsolutions.com
+                    istechglasgow@gmail.com
                   </a>
                 </div>
               </div>
@@ -856,7 +865,7 @@ function ContactSection() {
                     Walk-ins welcome, no appointment needed
                   </p>
                   <p className="text-green-400 font-medium">
-                    123 Tech Street, Suite 100
+                    193 Gallowgate, Glasgow G1 5DR, United Kingdom
                   </p>
                 </div>
               </div>
