@@ -12,7 +12,7 @@ import {
   ArrowRight,
   Clock,
   Shield,
-  DollarSign,
+  PoundSterling,
   Mail,
   MapPin,
   Menu,
