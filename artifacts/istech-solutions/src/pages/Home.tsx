@@ -1069,7 +1069,7 @@ function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-10">
           <div>
             <img
-              src="/logo.png"
+              src="/logo1.jpg"
               alt="ISTECH SOLUTIONS"
               className="h-10 w-auto mb-4"
               style={{ mixBlendMode: "screen" }}
