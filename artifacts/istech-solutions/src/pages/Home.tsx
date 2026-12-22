@@ -225,8 +225,8 @@ function TrustStrip() {
       text: "Certified Technicians",
     },
     {
-      icon: <DollarSign size={18} className="text-green-400" />,
-      text: "Affordable Pricing",
+     icon: <PoundSterling size={18} className="text-green-400" />,
+  text: "Affordable Pricing",
     },
     {
       icon: <CheckCircle size={18} className="text-red-400" />,
@@ -318,9 +318,11 @@ function ServicesSection() {
             Our Repair Services
           </h2>
           <p className="text-gray-400 max-w-xl mx-auto">
-            From quick fixes to complex repairs — our certified technicians have
-            seen it all and fixed it all.
-          </p>
+          From quick fixes to complex repairs – we repair all your Electronic devices.
+  <br />
+               Certified technicians ready to fix what is broken - today.
+</p>
+
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -549,14 +551,14 @@ function BeforeAfterSection() {
         "BEFORE2.jpeg",
       after:
         "AFTER.jpeg",
-      label: "Cracked Screen → Replaced",
+      label: "Dust cleaned out - Heating issues resolved",
     },
     {
       before:
         "before3.jpeg",
       after:
         "after3.jpeg",
-      label: "Water Damage → Fully Restored",
+      label: "Water damaged motherboards - Restored.",
     },
   ];
 
