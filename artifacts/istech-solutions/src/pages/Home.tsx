@@ -1076,7 +1076,7 @@ function Footer() {
             />
             <p className="text-gray-500 text-sm leading-relaxed max-w-xs">
               Your trusted IT repair center. Professional, fast, affordable — we
-              fix what others can't.
+              fix what others cannot.
             </p>
           </div>
 
