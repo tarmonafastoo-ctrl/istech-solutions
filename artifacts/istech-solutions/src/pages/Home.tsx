@@ -162,7 +162,7 @@ function HeroSection() {
         </h1>
 
         <p className="text-lg sm:text-xl text-gray-300 mb-10 max-w-2xl mx-auto animate-slide-up">
-          Fast, reliable solutions for laptops, PCs, and all your devices.
+          Fast, reliable solutions for laptops, PCs, and  all your Electronic devices.
           Certified technicians ready to fix what's broken — today.
         </p>
 
@@ -280,7 +280,7 @@ function ServicesSection() {
       description:
         "Comprehensive testing with professional-grade tools to identify failing components before they cause data loss.",
     
-        image:"/HARWARE DIGOSTIC.jpeg",
+        image:"/hard.jpeg",
       tags: ["Component Testing", "RAM / SSD", "Thermal"],
     },
     {
