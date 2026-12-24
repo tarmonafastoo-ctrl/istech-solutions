@@ -478,7 +478,7 @@ function GallerySection() {
       label: "Component Level Repair",
     },
     {
-      src: "HARWARE DIGNOSTIC.jpeg",
+      src: "hard.jpeg",
       label: "Hardware Diagnostics",
     },
     {
